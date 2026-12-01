@@ -1,6 +1,10 @@
 {
   "name": "steamos-controller-changer",
   "version": "1.1.2",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lonsdaleite/steamos-controller-changer.git"
+  },
   "description": "Decky Loader plugin to switch InputPlumber profiles: native, Legion Go S, and PS5 DualSense Edge",
   "author": "lonsdaleite",
   "license": "MIT",
